@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="stylesheet" href="page.css">
+    <title>Thala 7 Sneaker Store</title>
+</head>
+<body>
+    
+    <div class="navbar"> 
+         
+        <div class="logo"> Thala <span>7</span></div> 
+         
+        <div class="menu"> 
+          <ul> 
+            <li><a href="#">Home</a></li> 
+            <li><a href="#">About</a></li> 
+            <li><a href="#">Services</a></li> 
+            <li><a href="#">Contact</a></li> 
+          </ul> 
+        </div> 
+        <div class="icons"> 
+            <div> 
+                <input class="search" type="search" placeholder="Search..."> 
+            </div> 
+                <a href="#" class="cart-icon"></a> 
+                <div class="head"></div> 
+                <div class="body"></div> 
+            </div> 
+            <div class="icons"> 
+
+                <a href="#" class="cart-icon"><img src="shop.png" alt="Cart"></a> 
+                <a href="#" class="profile-icon"><img src="profile.png" alt="Profile"></a> 
+              </div> 
+               
+        </div> 
+    </div>
+    <h5>Home > SEVEN > Running Shoes</h5>
+    <div class="main-section">
+            <div class="carousel">
+                <img class="carousel-image" src="shoes2.jpg" alt="Image 1">
+                <img class="carousel-image" src="shoes3.jpg" alt="Image 2" style="display:none;">
+                <img class="carousel-image" src="shoes4.jpg" alt="Image 3" style="display:none;">
+                <img class="carousel-image" src="shoes5.jpg" alt="Image 3" style="display:none;">
+                <img class="carousel-image" src="shoes1.png" alt="Image 3" style="display:none;">
+            </div>
+        <div class="right-section">
+            <h1>SEVEN<br>Running Shoes</h1>
+            <p>
+            For exceptional fit, feel and smooth transition get going with these<br>
+            dual mid sole technology shoes constructed with molded EVS sock<br>
+            liner, gel at heel area, rubber outsole, fused upper and breathable...
+            </p>
+            <div class="product-section">
+                
+                <div class="price-section">
+                    <span class="price">₹1,399</span>
+                    <span class="discount">Save 12%</span>
+                    <span class="inclusive">Inclusive of all Taxes</span>
+                </div>
+                <div class="add-to-cart-section">
+                    
+                    <button class="add-to-cart"><a href='/final'>Add to cart</a></button>
+                </div>
+                <div class="images-container">
+                    <div class="scroll-container">
+                        <img src="shoes2.jpg" alt="Shoe Image 1">
+                        <img src="shoes3.jpg" alt="Shoe Image 2">
+                        <img src="shoes4.jpg" alt="Shoe Image 3">
+                        <img src="shoes5.jpg" alt="Shoe Image 4">
+                        
+                    </div>
+                    
+                    
+                </div>
+            </div>   
+        </div>
+    </div>
+    
+</body>
+</html>

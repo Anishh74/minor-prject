@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="page2.css"/>
+</head>
+<body>
+    <div class="navbar">
+        
+      <div class="logo"> Thala <span>7</span></div>
+        
+        <div class="menu">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="icons">
+            <div>
+                <input class="search" type="search" placeholder="Search...">
+            </div>
+                <a href="#" class="cart-icon"></a>
+                <div class="head"></div>
+                <div class="body"></div>
+            </div>
+            <div class="icons">
+                
+                <a href="#" class="cart-icon"><img src="shop.png" alt="Cart"></a>
+                <a href="#" class="profile-icon"><img src="profile.png" alt="Profile"></a>
+              </div>
+              
+        </div>
+    </div>
+    <div class="container">
+      <h1>Product Billing Page</h1>
+
+      <!-- Product -->
+      <div class="product">
+          <h3>Product: Running Shoes</h3>
+          <p>Price: ₹1399 per unit</p>
+          <label for="quantity-1">Quantity:</label>
+          <input type="number" id="quantity-1" min="1" value="1">
+      </div>
+      <!-- Generate Bill Button -->
+      <button class="generate-bill" id="generate-bill">Generate Bill</button>
+
+      <!-- Total Bill Display -->
+      <div class="total">
+          Total Bill: ₹<span id="total-bill">0</span>
+      </div>
+
+      <!-- Cart Summary -->
+      <div class="cart-summary">
+          <p><strong>Cart Summary:</strong></p>
+          <p>Running Shoes: <span id="sneakers-summary">0</span> units</p>
+          
+      </div>
+      <div class="order-summary">
+        <h2>Order Summary</h2>
+        <p>Running Shoes: <span id="sneakers-order-summary">0</span> units</p>
+        <p>Total Amount: ₹<span id="order-total-bill">0</span></p>
+    </div>
+  </div>
+  <button class="payment-button" id="proceed-to-payment">Proceed to Payment</button>
+                <div class="pay">
+                  <img src="./google-pay-acceptance-mark-icon.png" alt="gpay" >
+                  <img src="./razorpay-icon.png" alt="razorpay" >
+                  <img src="./pika-logo-icon.png" alt="pika" >
+                </div>
+            </div>  
+       </div>
+      
+        
+    </div>
+    <div class="down">
+        <div class="anchor"><a href='/page2'>>Continue Shopping</a></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

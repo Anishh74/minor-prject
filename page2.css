@@ -1,0 +1,280 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(74, 73, 73);
+    color: white;
+    padding: 10px 20px;
+    height: 50px;
+  }
+  
+  .logo {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(222, 198, 42);
+  }
+  
+  .logo span {
+    color: #ff4500; /* Orange color for the number 7 */
+  }
+  
+  
+  .menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 60px;
+  }
+  
+  .menu ul li {
+    margin-right: 10px;
+  }
+  
+  .menu ul li:last-child {
+    margin-right: 0;
+  }
+  
+  .menu ul li a {
+    color: white;
+    text-decoration: none;
+  }
+  .search-icon {
+    width: 24px;
+    height: 24px;
+    position: relative;
+    cursor: pointer;
+  }
+  input.search {
+    width: 260px;
+    border: 1px solid rgb(163, 157, 157);
+    display:flex;
+    background-color: lightsteelblue;
+    padding: 9px 3px 9px 10px;
+    background: transparent url("/assets/search.svg") no-repeat 13px;
+}
+.icons{
+    display: flex;
+}
+
+  
+  .body {
+    width: 4px;
+    height: 8px;
+    position: absolute;
+    top: 20px;
+    left: 60%;
+    transform: translateX(-60%);
+  }
+  
+  
+  .icons a {
+    height: 25px;
+    margin-left: 20px;
+    display:flex;
+    color: white;
+    text-decoration: none;
+    display: flex;
+  }
+  
+  .icons a:hover {
+    color: #ccc;
+  }
+  .container {
+    width: 70%;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+h1 {
+    text-align: center;
+    color: #333;
+}
+.product {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.product h3 {
+    margin: 0;
+}
+.product p {
+    margin: 5px 0;
+}
+.product label, .product input {
+    margin-right: 10px;
+}
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+}
+button:hover {
+    background-color: #218838;
+}
+.total {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+.cart-summary {
+    margin-top: 30px;
+    text-align: center;
+}
+.card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  margin-left: 20px;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+  color: rgb(52, 51, 51);
+}
+
+.coupon-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.coupon-section input{
+  
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.apply-coupon {
+  display: inline-flex;
+  padding: 5px;
+  background-color: #28a745;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  float: right;
+  width: 100px;
+}
+.card label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: rgb(88, 87, 87);
+}
+
+.card input[type="text"] {
+  width: calc(100% - 22px);
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.apply-coupon button {
+  width: 60%;
+  padding: 10px;
+  background-color :#218838;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.apply-coupon button:hover {
+  background-color:#218838; 
+  border: 0px solid #101b2fd4;
+}
+
+.card .summary {
+  margin-top: 20px;
+  color: rgb(42, 42, 42);
+}
+
+.card .summary div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.card .summary div:last-child {
+  font-weight: bold;
+  font-size: 18px;
+}
+.pay{
+  border: 2px solid brown;
+  display: flex;
+
+}
+.pay-now {
+  width: 100%;
+  padding: 15px;
+  background-color: #ff9900;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.pay-now:hover {
+  background-color: #e68a00;
+}
+
+.down{
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: flex-start;
+  background-color: rgb(141, 134, 134);
+
+}
+.pika-icon{
+  display: block;
+  margin: 20px auto 0;
+  width: 60px;
+  
+}
+.gpay-icon{
+  display: block;
+  margin: 20px auto 0;
+  width: 70px;
+}
+.razorpay-icon {
+  display: flex;
+  margin: 20px auto 0;
+  width: 150px;
+  height: fit-content;
+ 
+}
+.pay img{
+  display: block;
+  margin: 20px auto 0;
+  width: 70px;
+  height: fit-content;
+}
+/*<a href="#" class="gpay"><img src="./google-pay-acceptance-mark-icon.png" alt="gpay"></a>
+<a href="#" class="razorpay"><img src="./razorpay-icon.png" alt="razorpay"></a>
+<a href="#" class="pika"><img src="./pika-logo-icon.png" alt="pika"></a>  */
